@@ -2,7 +2,7 @@
 	"source": "builtin",
 	"applications": [
 		{
-			"app_key": "i5ucc.TextboxOSC",
+			"app_key": "unsignedcat.TextboxOSC",
 			"launch_type": "binary",
 			"binary_path_windows": "./VRCTextboxOSC.exe",
 			"is_dashboard_overlay": true,
